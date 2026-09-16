@@ -2,7 +2,7 @@
 
 # Fōrmulæ
 
-**One visual workspace for computing, composing, and conversing — where every expression is a tree you build by sight, not text you type.**
+**One visual workspace for composing, conversing, and computing — where every expression is a tree you build by sight, not text you type.**
 
 🌐 **Try it now at [formulae.org](https://formulae.org)**
 
@@ -10,9 +10,9 @@ Fōrmulæ is a web-based environment built around a single idea: information —
 
 The same expression can be used three ways:
 
-- **Compute** — evaluate it. Arithmetic, symbolic algebra, logic, lists, strings, control flow… the workspace is a live REPL — except you can return to any earlier question, change it, and recompute.
 - **Compose** — display it. Paragraphs, tables, equations, images, links, colors, lists — a Fōrmulæ document is pretty-printed like a page, so a single file is both a runnable program *and* readable documentation.
 - **Converse** — send it to an AI. The expression *is* the prompt; the model replies with another Fōrmulæ expression that renders in place. Because notation is structured, both the question and the answer can carry equations, matrices, tables, code, and inline images.
+- **Compute** — evaluate it. Arithmetic, symbolic algebra, logic, lists, strings, control flow… the workspace is a live REPL — except you can return to any earlier question, change it, and recompute.
 
 > Fōrmulæ is the only AI notebook where mathematical and scientific notation is a first-class data type in **both the question and the answer**. Connect OpenAI, Anthropic, or Google — or a private, local model via Ollama.
 
