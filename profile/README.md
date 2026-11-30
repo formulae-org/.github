@@ -50,3 +50,7 @@ For questions or general contact: **contact@formulae.org**
 
 All repositories are released under the
 [GNU Affero General Public License v3.0](https://www.gnu.org/licenses/agpl-3.0.html).
+
+## Examples
+
+![](https://github.com/formulae-org/.github/blob/main/images/ai.png)
