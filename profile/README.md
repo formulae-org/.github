@@ -56,3 +56,6 @@ All repositories are released under the
 ![](https://github.com/formulae-org/.github/blob/main/images/ai.png)
 
 ![](https://github.com/formulae-org/.github/blob/main/images/array_colors.png)
+
+![](https://github.com/formulae-org/.github/blob/main/images/progressive_formatting.png)
+
