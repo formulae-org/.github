@@ -54,3 +54,5 @@ All repositories are released under the
 ## Examples
 
 ![](https://github.com/formulae-org/.github/blob/main/images/ai.png)
+
+![](https://github.com/formulae-org/.github/blob/main/images/array_colors.png)
