@@ -59,3 +59,5 @@ All repositories are released under the
 
 ![](https://github.com/formulae-org/.github/blob/main/images/progressive_formatting.png)
 
+![](https://github.com/formulae-org/.github/blob/main/images/elementary_particles.png)
+
