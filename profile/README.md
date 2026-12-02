@@ -57,7 +57,7 @@ Response with a table:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/ai.png)
 
-Asking the AI model to apply formatting to its own response:
+Asking the AI ​​model to format its own response:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/array_colors.png)
 
