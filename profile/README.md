@@ -53,13 +53,21 @@ All repositories are released under the
 
 ## Examples
 
+Response with a table:
+
 ![](https://github.com/formulae-org/.github/blob/main/images/ai.png)
+
+Asking the AI model to apply formatting to its own response:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/array_colors.png)
 
 ![](https://github.com/formulae-org/.github/blob/main/images/progressive_formatting.png)
 
+Diagram with hyperlinks:
+
 ![](https://github.com/formulae-org/.github/blob/main/images/elementary_particles.png)
+
+Keycaps:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/cut_copy_paste.png)
 
