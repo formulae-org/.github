@@ -61,3 +61,5 @@ All repositories are released under the
 
 ![](https://github.com/formulae-org/.github/blob/main/images/elementary_particles.png)
 
+![](https://github.com/formulae-org/.github/blob/main/images/cut_copy_paste.png)
+
