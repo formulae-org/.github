@@ -74,3 +74,5 @@ Keycaps:
 Image recognition:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/image_mario.png)
+
+![](https://github.com/formulae-org/.github/blob/main/images/image_spot_differences.png)
