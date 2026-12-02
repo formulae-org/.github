@@ -71,6 +71,10 @@ Keycaps:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/cut_copy_paste.png)
 
+Generation of simple drawings:
+
+![](https://github.com/formulae-org/.github/blob/main/images/yin_yang.png)
+
 Image recognition:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/image_mario.png)
