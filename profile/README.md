@@ -71,3 +71,6 @@ Keycaps:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/cut_copy_paste.png)
 
+Image recognition:
+
+![](https://github.com/formulae-org/.github/blob/main/images/image_mario.png)
