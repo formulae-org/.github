@@ -89,6 +89,8 @@ Drawing can be mixed with other kind of expressions:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/polygons.png)
 
+![](https://github.com/formulae-org/.github/blob/main/images/venn_numbers.png)
+
 #### Image recognition
 
 The following prompts require a model able to interpret images:
