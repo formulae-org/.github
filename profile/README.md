@@ -87,6 +87,6 @@ The following prompts require model able to interpret images:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/image_mario.png)
 
-Prompt can ctual images with oher kind of expressions:
+Prompt can mix images with other kind of expressions:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/image_spot_differences.png)
