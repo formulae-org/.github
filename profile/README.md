@@ -71,6 +71,10 @@ All repositories are released under the
 
 ![](https://github.com/formulae-org/.github/blob/main/images/cut_copy_paste.png)
 
+#### Mathematics
+
+![](https://github.com/formulae-org/.github/blob/main/images/math_induction.png)
+
 #### Generation of simple drawings:
 
 When the requested drawings are simple (consisting of a few, simple graphic primitives), the model chooses to build SVG, which is a image format based in text, so a model able to generate images are not required:
