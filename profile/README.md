@@ -53,25 +53,27 @@ All repositories are released under the
 
 ## Examples
 
-Response with a table:
+#### Response with a table:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/ai.png)
 
-Asking the AI ​​model to format its own response:
+#### Asking the AI ​​model to format its own response:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/array_colors.png)
 
 ![](https://github.com/formulae-org/.github/blob/main/images/progressive_formatting.png)
 
-Diagram with hyperlinks:
+#### Diagram with hyperlinks:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/elementary_particles.png)
 
-Keycaps:
+#### Keycaps:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/cut_copy_paste.png)
 
-Generation of simple drawings:
+#### Generation of simple drawings:
+
+When the requested images are simple (consisting of a few graphics directive), the model chooses to build SVG
 
 ![](https://github.com/formulae-org/.github/blob/main/images/yin_yang.png)
 
