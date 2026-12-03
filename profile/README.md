@@ -65,11 +65,11 @@ All repositories are released under the
 
 #### Diagram with hyperlinks:
 
-The following is a image. In the Fōrmulæ notebook hyperlinks are real, they open a new tab in your browser with the required web address.
-
-The image is very compressed because of its size. Click to enlarge.
+The following is just a very compressed because of its size. Click to enlarge.
 
 ![](https://github.com/formulae-org/.github/blob/main/images/elementary_particles.png)
+
+In the Fōrmulæ notebook hyperlinks are real, they open a new tab in your browser with the required web address.
 
 #### Keycaps:
 
