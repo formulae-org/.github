@@ -65,7 +65,7 @@ All repositories are released under the
 
 #### Diagram with hyperlinks:
 
-The following is just a very compressed because of its size. Click to enlarge.
+The following is just a non-interactive image, very compressed because of its size. Click to enlarge.
 
 ![](https://github.com/formulae-org/.github/blob/main/images/elementary_particles.png)
 
