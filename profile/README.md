@@ -73,14 +73,20 @@ All repositories are released under the
 
 #### Generation of simple drawings:
 
-When the requested images are simple (consisting of a few graphics directive), the model chooses to build SVG
+When the requested drawings are simple (consisting of a few, simple graphic primitives), the model chooses to build SVG, which is a image format based in text, so a model able to generate images are not required:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/yin_yang.png)
 
+Drawing can be mixed with other kind of expressions:
+
 ![](https://github.com/formulae-org/.github/blob/main/images/polygons.png)
 
-Image recognition:
+#### Image recognition
+
+The following prompts require model able to interpret images:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/image_mario.png)
+
+Prompt can ctual images with oher kind of expressions:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/image_spot_differences.png)
