@@ -65,6 +65,10 @@ All repositories are released under the
 
 #### Diagram with hyperlinks:
 
+The following is a image. In the Fōrmulæ notebook hyperlinks are real, they open a new tab in your browser with the required web address.
+
+The image is very compressed because of its size. Click to enlarge.
+
 ![](https://github.com/formulae-org/.github/blob/main/images/elementary_particles.png)
 
 #### Keycaps:
@@ -87,7 +91,7 @@ Drawing can be mixed with other kind of expressions:
 
 #### Image recognition
 
-The following prompts require model able to interpret images:
+The following prompts require a model able to interpret images:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/image_mario.png)
 
