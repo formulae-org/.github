@@ -85,11 +85,21 @@ When the requested drawings are simple (consisting of a few, simple graphic prim
 
 ![](https://github.com/formulae-org/.github/blob/main/images/yin_yang.png)
 
-Drawing can be mixed with other kind of expressions:
+Drawing can be inside tables:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/polygons.png)
 
+Moiré patterns:
+
 ![](https://github.com/formulae-org/.github/blob/main/images/moire.png)
+
+Feynman diagram:
+
+![](https://github.com/formulae-org/.github/blob/main/images/feynman.png)
+
+Truchet tiles:
+
+![](https://github.com/formulae-org/.github/blob/main/images/truchet.png)
 
 #### Image recognition
 
