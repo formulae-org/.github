@@ -91,7 +91,7 @@ When the requested drawings are simple (consisting of a few, simple graphic prim
 
 ![](https://github.com/formulae-org/.github/blob/main/images/yin_yang.png)
 
-Drawing can be inside tables:
+Drawings can be anywhere:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/polygons.png)
 
