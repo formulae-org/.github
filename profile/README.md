@@ -77,7 +77,13 @@ In the Fōrmulæ notebook hyperlinks are real, they open a new tab in your brows
 
 #### Mathematics
 
+A mathematical proof:
+
 ![](https://github.com/formulae-org/.github/blob/main/images/math_induction.png)
+
+Creating a cheatsheet of formulas:
+
+![](https://github.com/formulae-org/.github/blob/main/images/integrals.png)
 
 #### Generation of simple drawings:
 
