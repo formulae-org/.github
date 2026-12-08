@@ -129,7 +129,7 @@ Prompt can mix images with other kind of expressions:
 
 #### Audio recognition
 
-Fōrmulæ supports audio expressions. They are shown as an icon. In the notebook they are actionable in order to play them.
+Fōrmulæ supports audio expressions. They are shown as icons. In the notebook they are actionable in order to be played.
 
 Audio expressions can be anywhere in both the prompt and the answer.
 
