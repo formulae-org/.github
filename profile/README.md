@@ -71,6 +71,12 @@ The following is just a non-interactive image, very compressed because of its si
 
 In the Fōrmulæ notebook hyperlinks are real, they open a new tab in your browser with the required web address.
 
+#### Context
+
+A prompt is sent together with the earlier prompts and answers above it, so it can refer to them:
+
+![](https://github.com/formulae-org/.github/blob/main/images/context_text.png)
+
 #### Keycaps:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/cut_copy_paste.png)
@@ -106,6 +112,10 @@ Feynman diagram:
 Truchet tiles:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/truchet.png)
+
+The context is not only text: here each prompt changes the drawing produced by the previous answer:
+
+![](https://github.com/formulae-org/.github/blob/main/images/context_drawings.png)
 
 #### Image recognition
 
