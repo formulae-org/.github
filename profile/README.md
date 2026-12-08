@@ -126,3 +126,11 @@ The following prompts require a model able to interpret images:
 Prompt can mix images with other kind of expressions:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/image_spot_differences.png)
+
+#### Audio recognition
+
+Fōrmulæ supports audio expressions. They are shown as an icon. In the notebook they are actionable in order to play them.
+
+Audio expressions can be anywhere in both the prompt and the answer.
+
+![](https://github.com/formulae-org/.github/blob/main/images/audio_table.png)
