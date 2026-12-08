@@ -93,7 +93,7 @@ Creating a cheatsheet of formulas:
 
 #### Generation of simple drawings:
 
-When the requested drawings are simple (consisting of a few, simple graphic primitives), the model chooses to build SVG, which is a image format based in text, so a model able to generate images are not required:
+When the requested drawings are simple (consisting of a few, simple graphic primitives), the model chooses to build SVG, which is a image format based in text, so a model able to generate images is **not** required:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/yin_yang.png)
 
