@@ -125,9 +125,17 @@ Pentagram construction by compass and straightedge
 
 ![](https://github.com/formulae-org/.github/blob/main/images/pentagram.png)
 
+Music sheet from a song:
+
+![](https://github.com/formulae-org/.github/blob/main/images/music_sheet.png)
+
 Celestial map:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/celestial_map.png)
+
+A typical calculus problem for the first year of university/college:
+
+![](https://github.com/formulae-org/.github/blob/main/images/calculus_cone.png)
 
 The context is not only text: here each prompt changes the drawing produced by the previous answer:
 
@@ -135,7 +143,7 @@ The context is not only text: here each prompt changes the drawing produced by t
 
 #### Image recognition
 
-The following prompts require a model able to interpret images:
+The following prompt requires a model able to interpret images:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/image_mario.png)
 
@@ -143,7 +151,22 @@ Prompt can mix images with other kind of expressions:
 
 ![](https://github.com/formulae-org/.github/blob/main/images/image_spot_differences.png)
 
-#### Audio recognition
+#### Image generation:
+
+The following prompt requires a model able to generate images:
+
+![](https://github.com/formulae-org/.github/blob/main/images/image_generation.png)
+
+#### Image edition:
+
+Credit: Twohy, D. (Director). (2004). *The Chronicles of Riddick* [Film]. Universal Pictures.
+![](https://github.com/formulae-org/.github/blob/main/images/image_edit.png)
+
+#### Image composition:
+
+![](https://github.com/formulae-org/.github/blob/main/images/image_composition.png)
+
+#### Audio
 
 Fōrmulæ supports audio expressions. They are shown as icons. In the notebook they are actionable in order to be played.
 
